@@ -1,0 +1,24 @@
+name: blazly
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - seo
+    - marketing
+    - remote
+about:
+  title: Blazly
+  description: The Blazly MCP Server gives AI agents Blazly's SEO, GEO and AI visibility tools, including site audits, keyword research, AI visibility across Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing.
+  icon: https://www.blazly.ai/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.blazly.ai/mcp
+  headers:
+    Authorization: "Bearer ${BLAZLY_API_KEY}"
+config:
+  secrets:
+    - name: blazly.api_key
+      env: BLAZLY_API_KEY
+      example: <YOUR_BLAZLY_API_KEY>
